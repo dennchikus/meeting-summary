@@ -1,0 +1,60 @@
+:root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #242923;
+  background: #f8f6f0;
+  font-synthesis: none;
+  line-height: 1.5;
+  --ink: #242923;
+  --muted: #5e635a;
+  --rule: #dcd8cc;
+  --accent: #194b48;
+  --accent-hover: #103c39;
+  --accent-pressed: #0a302e;
+  --accent-paper: #e7ede7;
+  --input-paper: #f2efe7;
+  --input-edge: #aba89b;
+  --error-ink: #902f23;
+  --button-ink: #fffdf7;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+h1, h2, h3, p, dl, dd { margin: 0; }
+
+h1, h2, h3 { text-wrap: balance; }
+
+button, textarea { font: inherit; }
+
+button { cursor: pointer; touch-action: manipulation; }
+
+button:disabled { cursor: wait; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 1;
+  top: 12px;
+  left: 12px;
+  padding: 12px 16px;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--button-ink);
+}
+
+.skip-link:not(:focus) { clip-path: inset(50%); }
